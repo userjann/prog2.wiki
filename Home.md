@@ -1,1 +1,3 @@
-Welcome to the prog2 wiki!
+Plannung:
+Website über Lego
+Mit bildern von eigenen Lego sets oder sonst selbsgebauten sachen
